@@ -9,3 +9,6 @@ target/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Site gerado pelo npm run build, empacotado no jar (build.cmd)
+backend/src/main/resources/META-INF/resources/
